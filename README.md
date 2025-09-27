@@ -1,5 +1,8 @@
 # high-res-tom
 
+## Note
+These code are the result of our team works, we used these for presentation, and I pushed here for demonstration.
+
 ## Problem Statement
 This project provides solutions to the 2D computerized traveltime tomography reconstruction problem. The basic problem setup is as so: 
 
